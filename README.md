@@ -74,3 +74,45 @@ analytics and Python development.
 ---
 
 ## 🎯 What I'm Looking For
+
+🏢 Remote internships in data analytics or Python development
+🎓 Paid fellowships → Outreachy, MLH Fellowship, GSoC 2025
+💼 Entry-level remote positions in data or automation
+🤝 Open source contributions to build real-world experience
+
+
+---
+
+## 📚 Education
+
+**B.S. Systems Engineering** — Universidad KUEPA, Mexico City
+- Relevant coursework: Artificial Intelligence, Machine Learning,
+  Big Data Systems, Data Mining, Python Programming,
+  Intelligent Systems, Scientific Computing
+- Expected graduation: 2025
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/bushra-rawat/">
+    <img src="https://img.shields.io/badge/LinkedIn-Bushra_Rawat-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:rawatbush2003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-rawatbush2003@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/rawbushra03">
+    <img src="https://img.shields.io/badge/GitHub-rawbushra03-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Turning data into decisions, one project at a time." 🚀</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rawbushra03&color=blueviolet&style=flat-square&label=Profile+Views" />
+</p>
